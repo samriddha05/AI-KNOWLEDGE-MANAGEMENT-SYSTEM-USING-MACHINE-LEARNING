@@ -1,0 +1,25 @@
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node.js and frontend build output
+node_modules/
+dist/
+
+# Local application data
+*.db
+*.sqlite
+*.sqlite3
+data/uploads/
+backend/data/uploads/
+
+# Local tooling output
+*.timestamp-*.mjs
